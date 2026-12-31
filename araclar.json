@@ -1,0 +1,426 @@
+{
+  "anahtar_deposu": [
+    [
+      "ad",
+      "islem"
+    ],
+    [
+      "ad",
+      "islem",
+      "tur"
+    ],
+    [
+      "islem"
+    ]
+  ],
+  "api_servis": [
+    [
+      "durum"
+    ]
+  ],
+  "arama_gecmisi": [
+    [
+      "sayi"
+    ]
+  ],
+  "balon": [
+    [
+      "kisa",
+      "konum",
+      "metin"
+    ],
+    [
+      "kisa",
+      "metin"
+    ],
+    [
+      "konum",
+      "metin"
+    ],
+    [
+      "metin"
+    ]
+  ],
+  "belge_bilgi": [
+    [
+      "uri"
+    ]
+  ],
+  "belge_oku": [
+    [
+      "uri"
+    ]
+  ],
+  "belge_olustur": [
+    [
+      "ad",
+      "tur",
+      "uri"
+    ]
+  ],
+  "belge_sil": [
+    [
+      "uri"
+    ]
+  ],
+  "belge_yaz": [
+    [
+      "icerik",
+      "uri"
+    ]
+  ],
+  "bildirim_gonder": [
+    [
+      "baslik",
+      "icerik"
+    ],
+    [
+      "baslik",
+      "icerik",
+      "kimlik"
+    ],
+    [
+      "baslik",
+      "icerik",
+      "kimlik",
+      "ses"
+    ],
+    [
+      "baslik",
+      "icerik",
+      "ses"
+    ]
+  ],
+  "bildirim_kanali": [
+    [
+      "ad",
+      "islem",
+      "kimlik"
+    ],
+    [
+      "islem",
+      "kimlik"
+    ]
+  ],
+  "bildirim_sil": [
+    [
+      "kimlik"
+    ]
+  ],
+  "bildirimler": [
+    []
+  ],
+  "dinle": [
+    [],
+    [
+      "anlik"
+    ]
+  ],
+  "diyalog_sor": [
+    [
+      "baslik",
+      "secenekler",
+      "tur"
+    ],
+    [
+      "baslik",
+      "tur"
+    ]
+  ],
+  "dosya_indir": [
+    [
+      "adres"
+    ],
+    [
+      "adres",
+      "baslik"
+    ]
+  ],
+  "dosya_paylas": [
+    [
+      "dosya",
+      "islem"
+    ]
+  ],
+  "dosya_sec": [
+    [
+      "hedef"
+    ]
+  ],
+  "duvarkagidi": [
+    [
+      "adres"
+    ],
+    [
+      "adres",
+      "kilit"
+    ],
+    [
+      "dosya"
+    ],
+    [
+      "dosya",
+      "kilit"
+    ]
+  ],
+  "fener": [
+    [
+      "durum"
+    ]
+  ],
+  "foto_cek": [
+    [
+      "dosya",
+      "kamera"
+    ]
+  ],
+  "gorev_zamanla": [
+    [
+      "aralik_ms",
+      "betik",
+      "islem",
+      "no",
+      "sarjda"
+    ],
+    [
+      "islem"
+    ],
+    [
+      "islem",
+      "no"
+    ]
+  ],
+  "hat_bilgi": [
+    []
+  ],
+  "hilal_tarayici": [
+    [
+      "adres"
+    ],
+    [
+      "adres",
+      "torsuz"
+    ]
+  ],
+  "hucre_bilgi": [
+    []
+  ],
+  "izci_sorgula": [
+    [
+      "hedef",
+      "tur"
+    ]
+  ],
+  "kamera_bilgi": [
+    []
+  ],
+  "kizilotesi": [
+    [
+      "desen",
+      "frekans",
+      "islem"
+    ],
+    [
+      "islem"
+    ]
+  ],
+  "klasor_izni": [
+    []
+  ],
+  "klasor_listele": [
+    [
+      "uri"
+    ]
+  ],
+  "klasor_olustur": [
+    [
+      "ad",
+      "uri"
+    ]
+  ],
+  "klasorler": [
+    []
+  ],
+  "konum_al": [
+    [
+      "istek",
+      "kaynak"
+    ]
+  ],
+  "medya_tara": [
+    [
+      "alt",
+      "yol"
+    ],
+    [
+      "yol"
+    ]
+  ],
+  "muzik_calar": [
+    [
+      "dosya",
+      "komut"
+    ],
+    [
+      "komut"
+    ]
+  ],
+  "nfc_islem": [
+    [
+      "islem"
+    ],
+    [
+      "islem",
+      "metin"
+    ]
+  ],
+  "padros_durum": [
+    [
+      "islem"
+    ]
+  ],
+  "padros_yedek": [
+    [
+      "islem"
+    ]
+  ],
+  "paket_yonet": [
+    [
+      "islem"
+    ],
+    [
+      "islem",
+      "paket"
+    ]
+  ],
+  "pano_oku": [
+    []
+  ],
+  "panoya_kopyala": [
+    [
+      "metin"
+    ]
+  ],
+  "parlaklik": [
+    [
+      "deger"
+    ],
+    [
+      "otomatik"
+    ]
+  ],
+  "parmakizi": [
+    [],
+    [
+      "baslik"
+    ]
+  ],
+  "pil_durumu": [
+    []
+  ],
+  "rehber_listele": [
+    []
+  ],
+  "sensor_oku": [
+    [
+      "ad",
+      "islem",
+      "sayi"
+    ],
+    [
+      "islem"
+    ]
+  ],
+  "ses_ayarla": [
+    [],
+    [
+      "duzey",
+      "kanal"
+    ]
+  ],
+  "ses_bilgi": [
+    []
+  ],
+  "ses_kayit": [
+    [
+      "dosya",
+      "islem",
+      "sure_sn"
+    ],
+    [
+      "islem"
+    ]
+  ],
+  "ses_motorlari": [
+    []
+  ],
+  "sesli_oku": [
+    [
+      "dil",
+      "kanal",
+      "metin"
+    ],
+    [
+      "dil",
+      "metin"
+    ],
+    [
+      "kanal",
+      "metin"
+    ],
+    [
+      "metin"
+    ]
+  ],
+  "sms_gonder": [
+    [
+      "kime",
+      "metin"
+    ]
+  ],
+  "sms_listele": [
+    [
+      "sayi",
+      "tur"
+    ]
+  ],
+  "telefon_ara": [
+    [
+      "numara"
+    ]
+  ],
+  "titret": [
+    [
+      "sure_ms"
+    ],
+    [
+      "sure_ms",
+      "zorla"
+    ]
+  ],
+  "usb_aygit": [
+    [
+      "aygit",
+      "islem"
+    ],
+    [
+      "islem"
+    ]
+  ],
+  "wifi_bilgi": [
+    []
+  ],
+  "wifi_guc": [
+    [
+      "durum"
+    ]
+  ],
+  "wifi_tara": [
+    []
+  ],
+  "yerel_paylas": [
+    [
+      "dosya"
+    ]
+  ]
+}

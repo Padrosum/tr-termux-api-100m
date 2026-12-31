@@ -1,0 +1,49 @@
+{
+  "tokenizer_sha256": "97d7b65122dbe5be607f82d1a11ab151b91ee40f1af022fe0021969a4234c90b",
+  "sure_sn": 57.2,
+  "train": {
+    "diyalog": 710110,
+    "token": 100001010,
+    "alanlar": {
+      "ag_konum": 16643448,
+      "cihaz": 17716234,
+      "ekran_bildirim": 2219112,
+      "otomasyon": 980762,
+      "padros": 12428549,
+      "pano_paylasim": 2063535,
+      "saf_klasor": 23535130,
+      "ses_kamera": 11974583,
+      "telefon": 12439657
+    }
+  },
+  "validation": {
+    "diyalog": 14203,
+    "token": 2000185,
+    "alanlar": {
+      "ag_konum": 339355,
+      "cihaz": 357083,
+      "ekran_bildirim": 45406,
+      "otomasyon": 20682,
+      "padros": 251784,
+      "pano_paylasim": 40612,
+      "saf_klasor": 456842,
+      "ses_kamera": 238283,
+      "telefon": 250138
+    }
+  },
+  "test": {
+    "diyalog": 14244,
+    "token": 2000081,
+    "alanlar": {
+      "ag_konum": 318253,
+      "cihaz": 350109,
+      "ekran_bildirim": 45470,
+      "otomasyon": 19825,
+      "padros": 259120,
+      "pano_paylasim": 42744,
+      "saf_klasor": 473783,
+      "ses_kamera": 239658,
+      "telefon": 251119
+    }
+  }
+}
