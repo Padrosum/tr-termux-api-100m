@@ -15,8 +15,9 @@ from tokenizers import Tokenizer
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from arac_tanimlari import ARACLAR, ARAC_BY_NAME
 
-TOK_YOL = "/home/padrosum/Projects/asya-karar/sonuc/karar-orta/tokenizer.json"
-CIKIS = Path("/home/padrosum/Projects/tr-termux-api-100m")
+import os
+TOK_YOL = os.environ.get("TOKENIZER_PATH", "tokenizer.json")
+CIKIS = Path(__file__).resolve().parent
 
 # Zengin Türkçe varlık havuzları (bölümler arası sızıntısız çeşitlilik için)
 ADLAR = ["Alihan", "Kerem", "Emre", "Yusuf", "Zeynep", "Elif", "Merve", "Can", "Burak", "Deniz",
